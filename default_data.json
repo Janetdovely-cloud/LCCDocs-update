@@ -106,6 +106,20 @@
           "url": "https://script.google.com/macros/s/AKfycbx9GWkluvcvTH5am7fwvSMacvMD3YCsPeJ-o9Ya3l_JsHsObOYt_p5W9AIXr9vKo4gjFw/exec",
           "desc": "退輔會線上申請系統",
           "type": "app"
+        },
+        {
+          "id": "frm_subsidy_apply",
+          "title": "初審網頁",
+          "url": "https://lccdavidxu3-pixel.github.io/subsidy-apply/",
+          "desc": "補助申請初審網頁",
+          "type": "web"
+        },
+        {
+          "id": "frm_subsidy_admin",
+          "title": "初審網頁後台",
+          "url": "https://lccdavidxu3-pixel.github.io/subsidy-apply/admin.html",
+          "desc": "補助申請初審後台管理",
+          "type": "app"
         }
       ]
     },
