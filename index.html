@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LCCDocs｜中壢分校文件管理 — 使用說明書</title>
+<style>
+:root{
+  --paper:#FBF6EA; --sheet:#FFFDF8; --ink:#2B2822; --muted:#6B645A; --rule:#E2D8C5;
+  --brand:#1DAD97; --link:#11806F; --gold:#F2B134; --pink:#E8738A; --teal-soft:#E4F4EF;
+  --gold-soft:#FEF5DC;
+  --shadow-sk:4px 4px 0 rgba(43,40,34,.14);
+  --wob:16px 8px 14px 10px / 10px 14px 8px 16px;
+  --wob2:10px 16px 8px 14px / 14px 8px 16px 10px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;
+  color:var(--ink);
+  line-height:1.7;
+  font-size:15px;
+  background-color:var(--paper);
+  background-image:radial-gradient(rgba(43,40,34,.10) 1px,transparent 1px);
+  background-size:22px 22px;
+}
+.wrap{max-width:920px;margin:0 auto;padding:30px 20px 70px}
+.hero{
+  background:var(--sheet);
+  border:2.5px solid var(--ink);
+  border-radius:var(--wob);
+  box-shadow:6px 6px 0 var(--ink);
+  padding:24px 28px;
+  margin-bottom:26px;
+}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.hero h1{margin:0 0 6px;font-size:26px;font-weight:900}
+.hero p{margin:0;color:var(--muted)}
+.dl-btn{
+  display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+  background:var(--brand);color:#fff;font-weight:900;padding:10px 18px;
+  border:2px solid var(--ink);border-radius:var(--wob);box-shadow:3px 3px 0 var(--ink);
+}
+.dl-btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.box{
+  background:var(--sheet);
+  border:2px dashed var(--brand);
+  border-radius:var(--wob2);
+  box-shadow:var(--shadow-sk);
+  padding:20px 24px;
+  margin-bottom:20px;
+}
+.box.gold{border-style:solid;border-color:var(--ink);background:var(--gold-soft)}
+h2{margin:0 0 12px;font-size:19px;font-weight:900;color:var(--link);display:flex;align-items:center;gap:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:10px}
+.mini{background:var(--paper);border:1.5px solid var(--ink);border-radius:12px;padding:12px 14px}
+.mini h3{margin:0 0 6px;font-size:15px}
+.mini p{margin:0;font-size:13px;color:var(--muted)}
+code{background:#EFE7D6;padding:2px 7px;border-radius:6px;font-family:Consolas,monospace;font-size:13px}
+ol,ul{margin:6px 0 0;padding-left:20px}
+li{margin-bottom:6px}
+.warn{background:#FDECEF;border:1.5px solid var(--pink);border-radius:10px;padding:10px 14px;margin-top:10px;font-size:13px}
+.footer{text-align:center;color:var(--muted);font-size:13px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="hero-top">
+      <div>
+        <h1>📁 LCCDocs｜中壢分校文件管理</h1>
+        <p>聯成電腦中壢分校行政／顧問專用桌面小工具 — 完整安裝與操作說明書</p>
+      </div>
+      <a class="dl-btn" href="LCCDocs_update.zip" download>⬇️ 下載最新版安裝包（ZIP）</a>
+    </div>
+  </div>
+
+  <div class="box gold">
+    <h2>🚀 一、首次安裝步驟（只需做一次）</h2>
+    <ol>
+      <li>點擊上方綠色按鈕下載 <code>LCCDocs_update.zip</code>（或從同仁處取得壓縮檔）。</li>
+      <li>對壓縮檔按右鍵 → 選擇<strong>「全部解壓縮」</strong>到固定資料夾（建議放在 <code>D:\LCCDocs</code>）。</li>
+      <li>打開資料夾，雙擊 <code>LCCDocs.exe</code> 即可啟動（可對它按右鍵 →「傳送到 → 桌面當作捷徑」）。</li>
+    </ol>
+    <div class="warn">
+      ⚠️ <strong>注意</strong>：請勿直接在壓縮檔裡面雙擊打開，一定要先「全部解壓縮」，個人釘選與自訂文件才能保存。
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>🧭 二、四大核心功能</h2>
+    <div class="grid">
+      <div class="mini">
+        <h3>📁 全部文件</h3>
+        <p>收錄招生文件、登記表格（含公訓、退輔會、初審網頁／後台）、註貸資料。支援關鍵字搜尋、📌 常用置頂、📋 一鍵複製連結，也可 ✏️ 自行新增或修改項目。</p>
+      </div>
+      <div class="mini">
+        <h3>💳 分期利率與試算</h3>
+        <p>輸入總金額與期數（6～30 期），即時算出 7 家方案的「業務吸收手續費」、「公司實收淨額」與「學員每期月付金」，並標出成本最低方案。</p>
+      </div>
+      <div class="mini">
+        <h3>🔄 借新還舊試算</h3>
+        <p>輸入原分期總金額、原期數、已繳期數、升等課程金額與新期數，自動算出未繳餘額與新每期金額，並可一鍵複製明細貼給學員。</p>
+      </div>
+      <div class="mini">
+        <h3>🎖️ 退輔會補助流程</h3>
+        <p>內建「14 個工作天開課日雙向試算器」（自動跳過週末與固定國定假日），一併算出收據申請日與 6 個月課表期限，並附三階段七步驟規範。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>⌨️ 三、快捷鍵一秒喚出與開機啟動</h2>
+    <ul>
+      <li><strong>全域快捷鍵（預設 <code>Ctrl+Alt+D</code>）</strong>：不管正在使用哪個視窗，按下 <code>Ctrl+Alt+D</code> 就會立刻把 LCCDocs 叫到最前面並自動跳到搜尋框。</li>
+      <li><strong>背景待命不佔空間</strong>：預設按右上角「✕」會縮小到背景待命，隨時按快捷鍵秒開；若要真正關閉，請點上方「⌨️ Ctrl+Alt+D」→「徹底結束程式」。</li>
+      <li><strong>自訂與開機啟動</strong>：點上方「⌨️ Ctrl+Alt+D」可更換快捷鍵組合（例如 <code>Alt+Space</code>），也能勾選「開機時自動在背景啟動」。</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>🔄 四、日後如何一鍵自動更新？</h2>
+    <ol>
+      <li>程式已內建雲端更新來源，每次開啟或按快捷鍵喚出時會悄悄檢查是否有新版本。</li>
+      <li>若有新版，畫面上方會出現黃色提示「🎉 發現新版本」，右上角按鈕也會閃亮提醒。</li>
+      <li>點 <strong>「查看並立即更新」→「立即更新並重啟」</strong>，程式會在幾秒內自動完成更新並重新開啟。</li>
+      <li><strong>個人設定完全保留</strong>：更新只會升級程式與內建清單，您自己釘選（📌）與新增的文件都不會消失。</li>
+    </ol>
+  </div>
+
+  <div class="footer">
+    聯成電腦中壢分校 (03) 4271238 · 地址：桃園市中壢區中正路183號
+  </div>
+</div>
+</body>
+</html>
