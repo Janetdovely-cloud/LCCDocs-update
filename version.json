@@ -1,5 +1,5 @@
 {
-  "version": "1.0.9",
-  "notes": "「當天有在上課的專班」調整為僅推薦開課距離當天 7 天內的課程",
+  "version": "1.1.0",
+  "notes": "依正式路線更新 AI 人工智慧、AI Agent、影音剪輯排課（支援跨分類先修課配對）",
   "url": "LCCDocs_update.zip"
 }
