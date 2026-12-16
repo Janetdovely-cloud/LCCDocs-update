@@ -1,0 +1,250 @@
+{
+  "categories": [
+    {
+      "id": "admission",
+      "name": "招生文件",
+      "tag": "招生",
+      "tagColor": "gold",
+      "desc": "面談和學員各式申請文件",
+      "items": [
+        {
+          "id": "adm_interview",
+          "title": "面談表",
+          "url": "https://drive.google.com/drive/folders/155hO-Ki1a3Lu0wkAmVGyTMpyYegVJyLy?usp=drive_link",
+          "desc": "Google Drive 資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "adm_retake",
+          "title": "重修活動申請書",
+          "url": "https://drive.google.com/drive/folders/1-thdmLgot6gXUvd7Ja0YGSpuzOLDjDmt?usp=sharing",
+          "desc": "Google Drive 資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "adm_subsidy",
+          "title": "原廠補助申請表",
+          "url": "https://drive.google.com/drive/folders/1u3OCCOppCa4WUHbgvkCGep1S8SI-IWsF",
+          "desc": "Google Drive 資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "adm_reserve",
+          "title": "課程權益保留單",
+          "url": "https://drive.google.com/drive/folders/1_ge-kGwkGsqApAkjdaO6paSMGDLoxZZ1",
+          "desc": "Google Drive 資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "adm_transfer_course",
+          "title": "課程轉換申請",
+          "url": "https://drive.google.com/drive/folders/1qMsGIBut2voq8D6DzJPaUaDFqzb1cDkF",
+          "desc": "Google Drive 資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "adm_transfer_person",
+          "title": "轉讓他人申請書",
+          "url": "https://drive.google.com/drive/folders/14e6wav9UvkKfV9J_FlnnSqI7uUNMmnGe",
+          "desc": "Google Drive 資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "adm_plan",
+          "title": "課程規劃書",
+          "url": "https://lccdavidxu3-pixel.github.io/course-plan-builder/?v=a873",
+          "desc": "線上課程規劃產生器",
+          "type": "web"
+        },
+        {
+          "id": "adm_plan_quiz",
+          "title": "規劃書 <測驗版>",
+          "url": "https://lccdavidxu3-pixel.github.io/course-plan-builder/quiz.html?v=a873",
+          "desc": "測驗版課程規劃產生器",
+          "type": "web"
+        },
+        {
+          "id": "adm_plan_custom",
+          "title": "課程規劃書自訂等級版",
+          "url": "https://lccdavidxu3-pixel.github.io/course-plan-builder/custom.html?v=a873",
+          "desc": "自訂等級版課程規劃產生器",
+          "type": "web"
+        },
+        {
+          "id": "adm_contract",
+          "title": "線上簽約",
+          "url": "https://docs.google.com/document/d/1DVJMxaz3k4ZG6R7dZNSAUWAmrg3wJUq09rYF75pyTeI/edit?tab=t.0",
+          "desc": "Google 文件",
+          "type": "doc"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "name": "登記表格",
+      "tag": "登記",
+      "tagColor": "pink",
+      "desc": "公訓繳件、教材申請與退輔會申請登記",
+      "items": [
+        {
+          "id": "frm_public_train",
+          "title": "公訓繳件表格",
+          "url": "https://docs.google.com/forms/d/1-tU11rsA-5ydBgRzwKShdokusOyvTxGOu8TJ2Ly07TY/viewform?edit_requested=true",
+          "desc": "Google 表單",
+          "type": "form"
+        },
+        {
+          "id": "frm_textbook",
+          "title": "教材申請登記",
+          "url": "https://script.google.com/macros/s/AKfycbyEXPU5YOi0YASq2dGBB_0uQMBQhHaw7S2n5wQ1DhjZ4zhOLf-DvNVtecAMbMa7WHenww/exec",
+          "desc": "線上登記系統",
+          "type": "app"
+        },
+        {
+          "id": "frm_veteran",
+          "title": "退輔會申請",
+          "url": "https://script.google.com/macros/s/AKfycbx9GWkluvcvTH5am7fwvSMacvMD3YCsPeJ-o9Ya3l_JsHsObOYt_p5W9AIXr9vKo4gjFw/exec",
+          "desc": "退輔會線上申請系統",
+          "type": "app"
+        }
+      ]
+    },
+    {
+      "id": "loan",
+      "name": "註貸資料",
+      "tag": "分期",
+      "tagColor": "teal",
+      "desc": "各家分期單位說明書",
+      "items": [
+        {
+          "id": "loan_zhongxin",
+          "title": "仲信",
+          "url": "https://drive.google.com/drive/folders/1M716TUSEPxiuNjP2JcuOGCjKafiQH_96",
+          "desc": "仲信分期說明書資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "loan_ecpay",
+          "title": "綠界",
+          "url": "https://drive.google.com/drive/folders/19tAydwgI8_CDPU1Un6jPJzS327dmmm77",
+          "desc": "綠界分期說明書資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "loan_linepay",
+          "title": "LINE Pay",
+          "url": "https://drive.google.com/drive/folders/1tt6Z3_Hfp4TOUyUbn4hYvVWXUOtUHIK6",
+          "desc": "LINE Pay 分期說明書資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "loan_yufu",
+          "title": "裕富",
+          "url": "https://drive.google.com/drive/folders/1Y7YB_zqEHBiVPFrVhu8HoFc3mw8rf3vO",
+          "desc": "裕富分期說明書資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "loan_herun",
+          "title": "和潤",
+          "url": "https://drive.google.com/drive/folders/1F4fWLrHYqKzDTAhr4iO9y9euq85tFmqI",
+          "desc": "和潤分期說明書資料夾",
+          "type": "folder"
+        },
+        {
+          "id": "loan_fuhua",
+          "title": "富華",
+          "url": "https://drive.google.com/drive/folders/1Ci0vFjOBESpb5eKV1CAYXBWNXhaD8BOZ",
+          "desc": "富華分期說明書資料夾",
+          "type": "folder"
+        }
+      ]
+    }
+  ],
+  "installment_rates": [
+    { "name": "富華超商", "rates": { "6": 3.5, "12": 4.5, "18": 5.5, "24": 6.5, "30": 10.5 } },
+    { "name": "富華信用卡", "rates": { "6": 5.0, "12": 6.0, "18": 7.0, "24": 8.5, "30": 10.5 } },
+    { "name": "仲信", "rates": { "6": 3.0, "12": 4.0, "18": 6.0, "24": 8.0, "30": 9.0 } },
+    { "name": "裕富", "rates": { "6": 3.0, "12": 4.0, "18": 6.0, "24": 8.0, "30": 9.0 } },
+    { "name": "和潤", "rates": { "6": 3.0, "12": 4.0, "18": 6.0, "24": 8.0, "30": 9.0 } },
+    { "name": "國泰世華刷卡", "rates": { "6": 3.5, "12": 4.8, "18": 7.0, "24": 8.5, "30": null } },
+    { "name": "綠界支付", "rates": { "6": 3.5, "12": 6.5, "18": 8.5, "24": 10.0, "30": null } }
+  ],
+  "veteran_flow": {
+    "phases": [
+      {
+        "phase": "第一階段：資格檢核與面談",
+        "steps": [
+          {
+            "step": "1. 資格檢核",
+            "title": "檢核同學是否具備退輔會身分",
+            "details": [
+              "須具備官兵退除役卡",
+              "須在輔導年限內（可向退輔會確認）",
+              "之前未使用過補助額度"
+            ]
+          },
+          {
+            "step": "2. 正常面談與報名",
+            "title": "進行正常面談與系統登錄",
+            "details": [
+              "繳費方式不能使用刷卡",
+              "需於系統勾選為「退輔會補助案件」"
+            ]
+          }
+        ]
+      },
+      {
+        "phase": "第二階段：資料製作與申請",
+        "steps": [
+          {
+            "step": "3. 製作資料",
+            "title": "通知主管或資教製作課表與申請資料",
+            "details": [
+              "申請日期須提前開課日期 14 個工作天（例：5/8 申請，開課日期須在 5/30 日後）",
+              "課表需在六個月內完成"
+            ]
+          },
+          {
+            "step": "4. 學生申請",
+            "title": "同學領取資料後前往退輔會申請",
+            "details": [
+              "由同學親自或依規定至退輔會辦理申請"
+            ]
+          },
+          {
+            "step": "5. 狀態追蹤與收據申請",
+            "title": "追蹤審核結果並申請收據",
+            "details": [
+              "追蹤同學是否通過審核",
+              "完成後通知主管或資教與財務申請收據",
+              "收據需在開課前一週提出申請"
+            ]
+          }
+        ]
+      },
+      {
+        "phase": "第三階段：開課與結訓",
+        "steps": [
+          {
+            "step": "6. 開課執行",
+            "title": "開始上課",
+            "details": [
+              "依排定課表正常上課"
+            ]
+          },
+          {
+            "step": "7. 結訓與補助請領",
+            "title": "領取證書與收據請領補助款",
+            "details": [
+              "結訓後領取證書和收據，至退輔會申請補助款",
+              "申請時限：結訓後 4 個月內要完成申請",
+              "其他要求：要有勞保記錄"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "footer_info": "聯成電腦中壢分校 (03) 4271238 · 地址：桃園市中壢區中正路183號"
+}
