@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "notes": "依正式路線更新 AI 人工智慧、AI Agent、影音剪輯排課（支援跨分類先修課配對）",
+  "version": "1.1.1",
+  "notes": "修正專班路線提示文字（近三個月 → 近六個月課表）",
   "url": "LCCDocs_update.zip"
 }
