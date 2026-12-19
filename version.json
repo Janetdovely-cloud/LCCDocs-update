@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "notes": "新增「📊 每日戰報」分頁（自動抓取學管每日績效統計與 Google Sheet 排班表）",
+  "version": "1.2.1",
+  "notes": "移除「📊 每日戰報」分頁（改由管理者電腦排程自動發送至群組）",
   "url": "LCCDocs_update.zip"
 }
