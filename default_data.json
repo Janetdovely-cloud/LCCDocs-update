@@ -50,27 +50,6 @@
           "type": "folder"
         },
         {
-          "id": "adm_plan",
-          "title": "課程規劃書",
-          "url": "https://lccdavidxu3-pixel.github.io/course-plan-builder/?v=a873",
-          "desc": "線上課程規劃產生器",
-          "type": "web"
-        },
-        {
-          "id": "adm_plan_quiz",
-          "title": "規劃書 <測驗版>",
-          "url": "https://lccdavidxu3-pixel.github.io/course-plan-builder/quiz.html?v=a873",
-          "desc": "測驗版課程規劃產生器",
-          "type": "web"
-        },
-        {
-          "id": "adm_plan_custom",
-          "title": "課程規劃書自訂等級版",
-          "url": "https://lccdavidxu3-pixel.github.io/course-plan-builder/custom.html?v=a873",
-          "desc": "自訂等級版課程規劃產生器",
-          "type": "web"
-        },
-        {
           "id": "adm_contract",
           "title": "線上簽約",
           "url": "https://docs.google.com/document/d/1DVJMxaz3k4ZG6R7dZNSAUWAmrg3wJUq09rYF75pyTeI/edit?tab=t.0",

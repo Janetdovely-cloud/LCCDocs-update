@@ -1,5 +1,5 @@
 {
-  "version": "1.2.6",
-  "notes": "修復 setup_lcc_login.bat 找不到 pip 與中文路徑問題；「使用說明」分頁新增直接下載 ZIP 按鈕",
+  "version": "1.2.7",
+  "notes": "移除「招生文件」中重複的 3 張課程規劃書卡片（統一整合在「📝 課程規劃書」分頁）",
   "url": "LCCDocs_update.zip"
 }
