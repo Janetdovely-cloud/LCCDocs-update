@@ -107,6 +107,10 @@ li{margin-bottom:6px}
         <p>支援「依日期查課」（當天上課中僅推薦開課 7 天內／該天起開課）與「🧭 專班路線排課」（不衝堂平行排／一門接一門，可一鍵複製計畫）。每 6 小時自動同步近六個月課表。</p>
       </div>
       <div class="mini">
+        <h3>📝 課程規劃書</h3>
+        <p>內嵌 6 個版本（原版、雷達、測驗、自訂等級、亮點、主題式亮點）自由切換，支援一鍵瀏覽器開啟印 A4／PDF；設定本機學管登入後可用流水號快查學員。</p>
+      </div>
+      <div class="mini">
         <h3>🎖️ 退輔會補助流程</h3>
         <p>內建「14 個工作天開課日雙向試算器」（自動跳過週末與固定國定假日），一併算出收據申請日與 6 個月課表期限，並附三階段七步驟規範。</p>
       </div>
@@ -130,6 +134,23 @@ li{margin-bottom:6px}
       <li>點 <strong>「查看並立即更新」→「立即更新並重啟」</strong>，程式會在幾秒內自動完成更新並重新開啟。</li>
       <li><strong>個人設定完全保留</strong>：更新只會升級程式與內建清單，您自己釘選（📌）與新增的文件都不會消失。</li>
     </ol>
+  </div>
+
+  <div class="box">
+    <h2>🔍 五、啟用「課程規劃書」學管流水號查詢（選配）</h2>
+    <p style="margin:0 0 10px">沒設定一樣可以正常使用課程規劃書；若希望在規劃書上方直接輸入流水號查出學員姓名／洽詢課程，請執行以下一次性設定：</p>
+    <p style="margin:0 0 12px">
+      <a class="dl-btn" href="lcc_lookup_setup.zip" download>⬇️ 下載學管查詢設定包（ZIP）</a>
+    </p>
+    <ol>
+      <li>確認電腦已安裝 <strong>Python 3.12</strong>（安裝時勾選 <code>Add Python to PATH</code>）：<a href="https://www.python.org/downloads/" target="_blank">官方下載頁面</a>。</li>
+      <li>將下載的 <code>lcc_lookup_setup.zip</code> 解壓縮，並把裡面的 <code>lookup_student.py</code> 複製到 <code>LCCDocs.exe</code> 旁邊（同一個資料夾）。</li>
+      <li>雙擊執行裡面的 <strong><code>setup_lcc_login.bat</code></strong>，會自動安裝必要套件並複製登入程式到 <code>D:\claude_data\學管系統\</code>。</li>
+      <li>依畫面提示輸入<strong>您自己的學管帳號與密碼</strong>（密碼會安全存進 Windows 認證管理員，不會寫成文字檔），最後看到 <strong>「登入成功」</strong> 即完成！</li>
+    </ol>
+    <div class="warn">
+      🔒 <strong>安全說明</strong>：設定包內<strong>完全不含</strong>任何人的帳號、密碼或金鑰，請每位同仁設定自己的學管帳密。
+    </div>
   </div>
 
   <div class="footer">
