@@ -1,5 +1,5 @@
 {
-  "version": "1.2.5",
-  "notes": "修正課程規劃書自動帶入卡住的問題（修復跳脫字元錯誤，恢復秒速自動填入與單科勾選）",
+  "version": "1.2.6",
+  "notes": "修復 setup_lcc_login.bat 找不到 pip 與中文路徑問題；「使用說明」分頁新增直接下載 ZIP 按鈕",
   "url": "LCCDocs_update.zip"
 }
